@@ -8,7 +8,7 @@
       "descripcion": "Participa en la sesión del Cafesitu, en la que se presentará el sistema de información de cuidados y la interoperabilidad con el SITU, así como una presentación de la prospectiva sobre el análisis de la información de equipamientos de cuidados y el entorno urbano, territorial y de movilidad. Jueves 10 de diciembre, 12:00 horas.",
       "imagen": "imagenes/Cafesitu Territorio y cuidados.jpeg",
       "fecha": "2026-12-09",
-      "link": "https://meetings-sedatu.webex.com/meetings-sedatu/j.php?MTID=m228cb2858dd8f2122ceea56e47c1eea9"
+      "link": "https://sistemas.sedatu.gob.mx/repositorio/s/ijULeB5ZQPeOxRDRymnOkw"
     },
      {
       "id": "2026-08-20-Cafesitu",
@@ -19,20 +19,20 @@
       "link": "https://sistemas.sedatu.gob.mx/repositorio/s/d_LaZR2IQY-t20UgAij6Pg"
     },
      {
+    "id": "2026-08-20-MapeodelRiesgo",
+      "titulo": "Mapeo del Riesgo: Cuidar el Territorio",
+      "descripcion": "Presentar del proyecto piloto del Piso del Gemelo Digital de Inundaciones para el Estado de México, el cual integra información demográfica, de costos materiales, riesgos de inundación y uso de suelo para fortalecer la prevención de riesgos y dar respuesta oportuna ante fenómenos de inundación.",
+      "imagen": "imagenes/Mapa de lenguas indígenas.png",
+      "fecha": "2026-10-19",
+      "link": "https://sistemas.sedatu.gob.mx/repositorio/s/-UL9pZg8TxSdOjJiPmhH8Q"
+    },
+     {
       "id": "2026-08-20-Ómnibus",
       "titulo": "Ómnibus de Preguntas territoriales",
       "descripcion": "Identificar las preguntas y necesidades de información de las personas usuarias con base en la Encuesta Intercensal 2025 de INEGI, para su posterior procesamiento y publicación de resultados en el SITU.",
       "imagen": "imagenes/Óbnibus 2.png",
       "fecha": "2026-11-10",
-      "link": "https://meetings-sedatu.webex.com/meetings-sedatu/j.php?MTID=m46e0287af51ac4eaaa570c4065eef069"
-    },
-    {
-    "id": "2026-08-20-Lenguas",
-      "titulo": "Voces del territorio: Mapa de lenguas indígenas",
-      "descripcion": "Explorar la distribución de la población hablante de lenguas indígenas en los municipios del territorio mexicano, a través de los resultados de la Encuesta Intercensal 2025 de INEGI.",
-      "imagen": "imagenes/Mapa de lenguas indígenas.png",
-      "fecha": "2026-10-19",
-      "link": "https://sistemas.sedatu.gob.mx/repositorio/s/D-39qTrmQ7-a4TrHU2XQAw"
+      "link": "https://sistemas.sedatu.gob.mx/repositorio/s/zNzn7zZjQO6jLz0YMD0wxQ"
     },
     {
       "id": "2026-10-01-Cafesitu LIDXI",
@@ -64,23 +64,7 @@
       "descripcion": "Consulta todos los detalles del Foro que se desarrolló los días 9 y 10 de septiembre organizado por la UAM y la SEDATU.\nFomentando un espacio permanente de encuentro entre academia, sociedad y gobiernos para vincular la producción de conocimiento con las necesidades y decisiones sobre el territorio. Su enfoque incorpora principios de ciencia abierta y ciudadana, gobernanza anticipatoria y geoprospectiva, con una mirada multiescalar sobre los retos urbanos, territoriales y de transición socioecológica.",
       "imagen": "imagenes/Foro de Diálogos UAM-SEDATU.png",
       "fecha": "2026-09-22",
-      "link": "https://sistemas.sedatu.gob.mx/repositorio/s/qWO0iTgTTEGupHxKCY7GCg"
-    },
-     {
-      "id": "2026-11-20-El SITU por dentro y fuera",
-      "titulo": "El SITU por dentro y fuera",
-      "descripcion": "Presentación del SITU en INEGI, menciona las funcionalidades que consultan las personas usuarias como en los desarrollos internos que lo alimentan, y conocer la experiencia de un instituto municipal de planeación en el uso de la plataforma, en el marco de la Semana de la Concienciación Geográfica y del Día Mundial de los Sistemas de Información Geográfica",
-      "imagen": "imagenes/INEGI Situ por dentro y fuera.jpeg",
-      "fecha": "2026-11-20",
-      "link": "https://sistemas.sedatu.gob.mx/repositorio/s/PIgxW4d8T5KJY81bm7M_MQ"
-    },
-     {
-      "id": "2026-11-18- De las CIG a los SIG",
-      "titulo": "Día del SIG 2026: De las CIG a los SIG, innovar para el territorio",
-      "descripcion": "En el marco de la Semana de Concienciación Geográfica, se participó en el Intercambio de experiencias en Sistemas de Información Geográfica (SIG), evento gestionado por CentroGeo para conocer y compartir experiencias, avances tecnológicos y aplicaciones orientadas a la generación, integración y aprovechamiento de información geoespacial. Durante la jornada se presentó el Sistema de Información Territorial y Urbano (SITU) como una herramienta para fortalecer la planeación territorial, la innovación institucional y la toma de decisiones en la administración pública.",
-      "imagen": "imagenes/GIS Day CentroGeo.jpeg",
-      "fecha": "2026-11-18",
-      "link": "https://sistemas.sedatu.gob.mx/repositorio/s/kQ0sZbaXQqaErlobXcQV2Q"
+      "link": "https://sistemas.sedatu.gob.mx/repositorio/s/X7gQYH3hRpSLIReztehXWA"
     },
      {
       "id": "2026-09-03-UDG",
@@ -97,6 +81,22 @@
       "imagen": "imagenes/UNRC.png",
       "fecha": "2026-11-30",
       "link": "https://sistemas.sedatu.gob.mx/repositorio/s/0D5MyqwjQfelQ2xn-6j4kg"
+    },
+     {
+      "id": "2026-11-20-El SITU por dentro y fuera",
+      "titulo": "El SITU por dentro y fuera",
+      "descripcion": "Presentación del SITU en INEGI, menciona las funcionalidades que consultan las personas usuarias como en los desarrollos internos que lo alimentan, y conocer la experiencia de un instituto municipal de planeación en el uso de la plataforma, en el marco de la Semana de la Concienciación Geográfica y del Día Mundial de los Sistemas de Información Geográfica",
+      "imagen": "imagenes/INEGI Situ por dentro y fuera.jpeg",
+      "fecha": "2026-11-20",
+      "link": "https://sistemas.sedatu.gob.mx/repositorio/s/PIgxW4d8T5KJY81bm7M_MQ"
+    },
+     {
+      "id": "2026-11-18- De las CIG a los SIG",
+      "titulo": "Día del SIG 2026: De las CIG a los SIG, innovar para el territorio",
+      "descripcion": "En el marco de la Semana de Concienciación Geográfica, se participó en el Intercambio de experiencias en Sistemas de Información Geográfica (SIG), evento gestionado por CentroGeo para conocer y compartir experiencias, avances tecnológicos y aplicaciones orientadas a la generación, integración y aprovechamiento de información geoespacial. Durante la jornada se presentó el Sistema de Información Territorial y Urbano (SITU) como una herramienta para fortalecer la planeación territorial, la innovación institucional y la toma de decisiones en la administración pública.",
+      "imagen": "imagenes/GIS Day CentroGeo.jpeg",
+      "fecha": "2026-11-18",
+      "link": "https://sistemas.sedatu.gob.mx/repositorio/s/kQ0sZbaXQqaErlobXcQV2Q"
     },
      {
       "id": "2026-08-20-INAFED-OSM",
